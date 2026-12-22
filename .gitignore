@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+# frontend/dist is NOT ignored: it is committed for deployment
+dist/

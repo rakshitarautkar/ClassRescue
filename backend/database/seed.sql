@@ -1,0 +1,1 @@
+-- Sample data from the problem statement (next stage)
